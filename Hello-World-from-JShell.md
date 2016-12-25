@@ -47,7 +47,7 @@ Just type `giga` in the prompt and give the argument `Script.jshell`
 ***
 
 ###2. Script Files
->Script files are basically a file, which can be of any extension but recommended to be .JSHELL that contain commands in order of execution.
+>Script file is basically a file, which can be of any extension but recommended to be .JSHELL, that contain commands in order of execution.
 
 Now you'd be prompted by the `giga command line` in which everything you type other than quit-giga will be appended to the file specified.  
 
