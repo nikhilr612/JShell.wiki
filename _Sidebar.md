@@ -1,1 +1,1 @@
-This is The JShell wiki. It takes you through fairly detailed documentation of the JShell commands and also makes it a breeze 
+This is The JShell wiki. It takes you through fairly detailed documentation of the JShell commands and also makes it a breeze.This wiki is also at the moment incomplete, but surely will be completed. 
