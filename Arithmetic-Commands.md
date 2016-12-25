@@ -3,4 +3,4 @@
 2.`sub` Command  
 3.`mul` Command  
 4.`div` Command  
-5.`mod` Command   
+5.`modulus` Command   
