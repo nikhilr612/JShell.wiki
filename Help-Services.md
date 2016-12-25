@@ -32,4 +32,39 @@ Example `"Hello World"`
 
 ##Creating JShell Manual
 JShell has built in manual command which generates .html file with help for if not all,but most of the commands in JShell.  
-This is the `?generate-html-help` or `?ghh` command. This command creates a list of help for all the commands and arranges them in a html(Hyper Text Markup Language) file, which can be opened by your browser. This command takes two parameters, one is  the file to save the command table(help) to and weather to include the prefixed commands like `!run-script`
+This is the `?generate-html-help` or `?ghh` command. This command creates a list of help for all the commands and arranges them in a html(Hyper Text Markup Language) file, which can be opened by your browser. This command takes two parameters, one is  the file to save the command table(help) to and weather to include the prefixed commands like `!run-script`  
+
+_The built-in Help for Generate HTML Help_
+
+```bash
+JShell> ?help ?ghh
+Command: ?generate-HTML-help
+Abbrev:  ?ghh
+Params:  (file-name, include-prefixed)
+Description: Generates an HTML file with command descriptions.
+(Similar to output of ?list, but in HTML format).
+Number of parameters: 2
+file-name       String  Path to the file to save the table to.
+include-prefixed        boolean Whether to include commands with prefix (usually system or advanced functionality).
+
+
+JShell>
+```
+
+###`?list` and `?list-all` Commands
+Everyone is not a Super Computer or a Computer to be specific, neither are we hard drives and sometimes we forget the commands, I know you can look it up here,but when there's no internet?  
+You can ask help from the `list` brothers(commands)  
+The `?list` or `?l` command takes one parameter i.e, the starting letter or more likely String of the commands it will search for.  
+Ex:  
+```bash
+JShell> ?list c
+abbrev  name    params
+cls     clear   ()
+cw      create-window   (title, width, height, visibility)
+cwd     current-working-directory       ()
+c       copy    (file, copyfile)
+-/      com     (p1)
+JShell>
+```
+
+The `?list-all` or `?la` command takes no parameters and lists all the available commands.
