@@ -2,7 +2,7 @@ This article will guide you through Making a simple Hello World Script in JShell
 ###1. The Direct Command
 First Fire up JShell by Running(Double Clicking) the Run.bat file if you chose the full version. Then you will see an interface somewhat like this
 
-```
+```bash
 Welcome to JShell 2.0
 JShell
 JShell>_
@@ -10,7 +10,7 @@ JShell>_
 Now type `print "HelloWorld"` and press Enter/Return
 You'll soon see that in that void like window open it'll now display
 
-```python
+```bash
 C:\Tests-Folder-For-Programs\JShell>java -jar JShell.jar
 Welcome to JShell 2.0
 JShell
@@ -33,7 +33,7 @@ We can create a script file with any extension,but for now we'll just use the `.
 We can create it with even notepad, but there is way we can do it right from the Shell.
 
 Now your Shell should be ...
-```python
+```bash
 C:\Tests-Folder-For-Programs\JShell>java -jar JShell.jar
 Welcome to JShell 2.0
 JShell
@@ -56,7 +56,7 @@ Now you'd be prompted by the `giga command line` in which everything you type ot
 Now answer the giga prompt with proper command syntax as we're writing a script file which we'll be executing later.
 It should be like this according to this tutorial's goals.
 
-```python
+```bash
 JShell> giga Script.jshell
 JShell-giga$ print "Hi I'm JShell"
 JShell-giga$ print "I can read(Commands)"
@@ -83,6 +83,8 @@ There are a lot more commands to go through, and these're getting your hands dir
 ##Quick Summary
 1. `print` Command
 2. `!run-script` Command
-3. Script File Making
-***
-####Happy Shell Exploring
+3. Script File Making  
+
+***  
+
+####Happy Shell Exploring 
