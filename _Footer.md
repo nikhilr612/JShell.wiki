@@ -1,1 +1,1 @@
-####JShell a tool for quick executors and speeders and some young DEVs to get started. This is a shell coded in Java and is currently under Development. Any suggestion are welcome.
+####JShell a tool for quick executors and speeders and some young DEVs to get started. This is a shell coded in Java and is currently under Development. Any suggestion is welcome.
