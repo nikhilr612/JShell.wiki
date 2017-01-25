@@ -3,3 +3,14 @@ JShell has multiple network related advance features/functionality that includes
 > There are two ways to attain yourself a quick server  
 >     1. socket-server command  
 >     2. Socket Extension
+
+####1.    `socket-server(port)` Command
+
+It is highly recommended that you don't use this command as it is buggy and may be deprecated in later versions.
+The usage of this method is discouraged.
+
+```java
+void socket-server(int port)
+```
+
+The above states socket-server is a command that takes one parameter i.e, the port on which the socket server is to be run. A network address is like your address and the port number is like a suite or room. If the port specified is preoccupied it will result in an exception(error). It is recommended to use ports ranging from 6000 - 9999
