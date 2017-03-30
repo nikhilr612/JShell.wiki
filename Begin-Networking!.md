@@ -4,7 +4,7 @@ JShell has multiple network related advance features/functionality that includes
 >     1. socket-server command  
 >     2. Socket Extension
 
-####1.    `socket-server(port)` Command
+#### 1.    `socket-server(port)` Command
 
 It is highly recommended that you don't use this command as it is buggy and may be deprecated in later versions.
 The usage of this method is discouraged.
