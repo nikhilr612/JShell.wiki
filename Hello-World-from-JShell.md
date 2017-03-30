@@ -1,5 +1,5 @@
 This article will guide you through Making a simple Hello World Script in JShell.  
-###1. The Direct Command
+## 1. The Direct Command
 First Fire up JShell by Running(Double Clicking) the Run.bat file if you chose the full version. Then you will see an interface somewhat like this
 
 ```bash
@@ -46,7 +46,7 @@ Just type `giga` in the prompt and give the argument `Script.jshell`
 
 ***
 
-###2. Script Files
+### 2. Script Files
 >Script file is basically a file, which can be of any extension but recommended to be .JSHELL, that contain commands in order of execution.
 
 Now you'd be prompted by the `giga command line` in which everything you type other than quit-giga will be appended to the file specified.  
