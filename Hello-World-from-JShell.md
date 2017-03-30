@@ -1,5 +1,5 @@
 This article will guide you through Making a simple Hello World Script in JShell.  
-## 1. The Direct Command
+### 1. The Direct Command
 First Fire up JShell by Running(Double Clicking) the Run.bat file if you chose the full version. Then you will see an interface somewhat like this
 
 ```bash
@@ -80,11 +80,11 @@ Hurray!Hurrah(Whatever, you get it?)! You've created your very own Script file i
 There are a lot more commands to go through, and these're getting your hands dirty!
 
 ***
-##Quick Summary
+### Quick Summary
 1. `print` Command
 2. `!run-script` Command
 3. Script File Making  
 
 ***  
 
-####Happy Shell Exploring 
+#### Happy Shell Exploring 
