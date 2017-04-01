@@ -16,4 +16,13 @@ void socket-server(int port)
 The above states socket-server is a command that takes one parameter i.e, the port on which the socket server is to be run. A network address is like your address and the port number is like a suite or room. If the port specified is preoccupied it will result in an exception(error). It is recommended to use ports ranging from 6000 - 9999  
 
 Also If you are on Linux and it gives you an error while accessing port 21, then you must be a `sudo` or `root user`.  
-The better thing to do is to just access another port. It's not worth the effort. 
+The better thing to do is to just access another port. It's not worth the effort.
+#### 2. Using the Socket Extension
+
+If this is your first time hearing about extensions then, it is strongly recommended that you take a look at the [extensions](https://github.com/nikhil10marvel/JShell/wiki/JShell-Extensions) page.
+
+JShell has a primitive socket extension, that creates a whole new process on your machine. It does not interfere with the working of JShell itself, which is also another reason why extensions could be used.
+
+#### 3. Using `netutils`
+
+NetUtils as of 4-1-2017 is featured in the next update, which is basically a collection of Networking related extensions that are stored in a particular folder and can be accessed by using the `netutils` command.
