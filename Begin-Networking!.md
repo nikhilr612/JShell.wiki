@@ -26,3 +26,5 @@ JShell has a primitive socket extension, that creates a whole new process on you
 #### 3. Using `netutils`
 
 NetUtils as of 4-1-2017 is featured in the next update, which is basically a collection of Networking related extensions that are stored in a particular folder and can be accessed by using the `netutils` command.
+
+> For Custom server functionality try OpenScriptingEnd
